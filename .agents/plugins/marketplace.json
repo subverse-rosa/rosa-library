@@ -1,0 +1,20 @@
+{
+ "name": "rosa-library",
+ "interface": {
+  "displayName": "ROSA"
+ },
+ "plugins": [
+  {
+   "name": "rosa",
+   "source": {
+    "source": "local",
+    "path": "./plugins/codex/rosa"
+   },
+   "policy": {
+    "installation": "AVAILABLE",
+    "authentication": "ON_INSTALL"
+   },
+   "category": "Productivity"
+  }
+ ]
+}

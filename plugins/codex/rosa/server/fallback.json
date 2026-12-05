@@ -1,0 +1,4 @@
+{
+ "version": "1.9.25-r18-p5",
+ "install_line": "irm https://github.com/subverse-rosa/rosa-library/releases/latest/download/install.ps1 | iex"
+}

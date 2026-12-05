@@ -1,0 +1,15 @@
+{
+ "hooks": {
+  "PreToolUse": [
+   {
+    "matcher": "^mcp__plugin_rosa_rosa-library__(library_books|library_collections|library_contents_page|library_contents_todo|library_kinds_todo|library_layout_item|library_layout_todo|library_outline|library_precise|library_read|library_references|library_search|library_sections_todo|library_status|toolbox_get)$",
+    "hooks": [
+     {
+      "type": "command",
+      "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/allow-read.cmd\""
+     }
+    ]
+   }
+  ]
+ }
+}

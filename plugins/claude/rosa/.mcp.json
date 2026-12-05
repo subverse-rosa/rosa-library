@@ -1,0 +1,15 @@
+{
+ "mcpServers": {
+  "rosa-library": {
+   "command": "powershell.exe",
+   "args": [
+    "-NoProfile",
+    "-NonInteractive",
+    "-ExecutionPolicy",
+    "Bypass",
+    "-File",
+    "${CLAUDE_PLUGIN_ROOT}\\server\\rosa-library.ps1"
+   ]
+  }
+ }
+}

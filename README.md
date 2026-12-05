@@ -40,6 +40,18 @@ are kept. To remove them too, run the app folder's `uninstall.ps1 -RemoveLibrary
 - **Updates.** ROSA asks GitHub once a day whether a newer release is out (you can turn this off in Maintenance ›
   This PC). An update is installed only when you click, beside the version you use, which you can go back to.
 
+## With an AI app
+
+This repository is also a plugin marketplace. Its plugin, `rosa`, carries the ROSA study skill and lets the AI app
+search and read your books through ROSA Library on the same PC. The skill works without ROSA Library; the library tools
+then say how to install it.
+
+- **Claude Code** (the Claude desktop app's Code tab, or the terminal): `/plugin install rosa --marketplace subverse-rosa/rosa-library`
+- **Codex and the ChatGPT desktop app:** add the marketplace `subverse-rosa/rosa-library` on the Plugins page and install
+  ROSA, or in a terminal: `codex plugin marketplace add subverse-rosa/rosa-library`, then `codex plugin add rosa@rosa-library`.
+
+The library tools run on your PC, so they are not available in ChatGPT or Claude on the web or on a phone.
+
 ## Honest limits
 
 - **Windows only.** Windows 10 or 11, 64-bit, with Windows PowerShell 5.1 (part of Windows). ROSA opens in a Microsoft

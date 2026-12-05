@@ -1,0 +1,22 @@
+{
+ "name": "rosa",
+ "displayName": "ROSA",
+ "version": "1.9.25-r18-p5",
+ "description": "Reformed Orthodoxy Study Assistant (ROSA), with tools for your own books in ROSA Library when it is installed.",
+ "author": {
+  "name": "ROSA"
+ },
+ "icon": ".claude-plugin/icon.png",
+ "keywords": [
+  "theology",
+  "bible",
+  "reformed",
+  "library"
+ ],
+ "metadata": {
+  "skill": "1.9.25-r18",
+  "plugin_rev": 5,
+  "requires": "Nothing for the skill. The library and toolbox tools need ROSA Library on this PC (Windows 10 or 11): irm https://github.com/subverse-rosa/rosa-library/releases/latest/download/install.ps1 | iex"
+ },
+ "homepage": "https://github.com/subverse-rosa/rosa-library"
+}

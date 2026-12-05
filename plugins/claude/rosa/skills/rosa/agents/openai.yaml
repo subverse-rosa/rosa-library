@@ -1,0 +1,10 @@
+interface:
+  display_name: ROSA
+  short_description: "以改革宗正统为底色的研经、神学研究、灵修、讲章预备、主日礼仪与第三空间教案编排助手。"
+policy:
+  products:
+    - chatgpt
+    - codex
+    - api
+    - atlas
+  allow_implicit_invocation: true

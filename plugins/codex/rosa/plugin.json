@@ -1,0 +1,43 @@
+{
+ "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+ "name": "rosa",
+ "version": "1.9.25-r18-p5",
+ "description": "Reformed Orthodoxy Study Assistant (ROSA), with tools for your own books in ROSA Library when it is installed.",
+ "author": {
+  "name": "ROSA"
+ },
+ "keywords": [
+  "theology",
+  "bible",
+  "reformed",
+  "library"
+ ],
+ "extensions": {
+  "com.openai": {
+   "interface": {
+    "displayName": "ROSA",
+    "shortDescription": "Reformed study assistant, with your own books",
+    "longDescription": "Reformed Orthodoxy Study Assistant (ROSA), with tools for your own books in ROSA Library when it is installed. The library tools need ROSA Library on this Windows PC; the skill works without it.",
+    "developerName": "ROSA",
+    "category": "Productivity",
+    "capabilities": [
+     "Read",
+     "Write"
+    ],
+    "defaultPrompt": [
+     "Use ROSA to study Romans 5 with sources from my library.",
+     "Use ROSA to search my library for the covenant of works."
+    ],
+    "brandColor": "#1E3A36",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+   }
+  },
+  "x-rosa": {
+   "skill": "1.9.25-r18",
+   "plugin_rev": 5,
+   "requires": "Nothing for the skill. The library and toolbox tools need ROSA Library on this PC (Windows 10 or 11): irm https://github.com/subverse-rosa/rosa-library/releases/latest/download/install.ps1 | iex"
+  }
+ },
+ "homepage": "https://github.com/subverse-rosa/rosa-library"
+}
