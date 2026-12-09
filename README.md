@@ -5,7 +5,7 @@ indexes them on your PC, finds passages by their words and by their meaning, and
 the page it is on. Nothing about your books leaves your PC unless you send it yourself (a rendering report you
 attach to an issue, below).
 
-This is release 0.4.2. It is free for personal, church and teaching use; see `TERMS.md` in the app folder.
+This is release 0.4.3. It is free for personal, church and teaching use; see `TERMS.md` in the app folder.
 The code is not open source.
 
 ## Install
