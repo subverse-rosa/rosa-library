@@ -48,6 +48,6 @@ default_tools_approval_mode = "writes"
 
 ## Versions
 
-This plugin is version 1.9.25-r18-p5: ROSA skill 1.9.25-r18, plugin revision 5.
+This plugin is version 1.9.25-r18-p6: ROSA skill 1.9.25-r18, plugin revision 6.
 The skill's licence is in `skills/rosa/LICENSE.md`. The plugin's own files (its launcher and this README) are part of
 ROSA Library and under its terms, in `LICENSE.md`.

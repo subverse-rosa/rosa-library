@@ -61,8 +61,11 @@ then say how to install it.
 - **Claude Code** (the Claude desktop app's Code tab, or the terminal): `/plugin install rosa --marketplace subverse-rosa/rosa-library`
 - **Codex and the ChatGPT desktop app:** add the marketplace `subverse-rosa/rosa-library` on the Plugins page and install
   ROSA, or in a terminal: `codex plugin marketplace add subverse-rosa/rosa-library`, then `codex plugin add rosa@rosa-library`.
+- **Google Antigravity** (the app and its command line): in PowerShell, then restart Antigravity:
+  `irm https://raw.githubusercontent.com/subverse-rosa/rosa-library/main/plugins/antigravity/install.ps1 | iex`
 
-The library tools run on your PC, so they are not available in ChatGPT or Claude on the web or on a phone.
+The library tools run on your PC, so they are not available in the Gemini app, or in
+ChatGPT or Claude on the web or on a phone.
 
 ## Honest limits
 

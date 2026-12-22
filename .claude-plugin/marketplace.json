@@ -5,14 +5,14 @@
  },
  "metadata": {
   "description": "The ROSA study skill, with tools for ROSA Library.",
-  "version": "1.9.25-r18-p5"
+  "version": "1.9.25-r18-p6"
  },
  "plugins": [
   {
    "name": "rosa",
    "source": "./plugins/claude/rosa",
    "description": "Reformed Orthodoxy Study Assistant (ROSA), with tools for your own books in ROSA Library when it is installed.",
-   "version": "1.9.25-r18-p5"
+   "version": "1.9.25-r18-p6"
   }
  ]
 }
