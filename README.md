@@ -2,10 +2,10 @@
 
 ROSA Library is a reading and search app for the books you already own: PDFs and EPUBs in a folder on your PC. It
 reads them on your PC, finds passages by their words and by their meaning, and shows each passage in its book with
-the page it is on. Nothing about your books leaves your PC unless you send it yourself (a rendering report you
-attach to an issue, below).
+the page it is on. Nothing about your books leaves your PC unless you send it yourself: passages an AI app you
+connected asks for, books you upload to your own NotebookLM, or a rendering report you attach to an issue (below).
 
-This is release 0.6.0. It is free for personal, church and teaching use; see `TERMS.md` in the app folder.
+This is release 0.7.0. It is free for personal, church and teaching use; see `TERMS.md` in the app folder.
 The code is not open source.
 
 ## Install
@@ -49,6 +49,9 @@ are kept. To remove them too, run the app folder's `uninstall.ps1 -RemoveLibrary
 - **Bibles.** Six public-domain or openly licensed Bibles (KJV, Geneva 1599, the Chinese Union Version in traditional
   and simplified characters, SBLGNT, WLC; about 41 MB) can be downloaded from eBible.org from inside ROSA, when you
   ask. Each file is checked before it is kept, and its credit and licence are shown with it.
+- **NotebookLM.** A collection can be made ready as files for a NotebookLM notebook, with long books split to fit; you
+  drag them in. Uploading them from ROSA instead is an advanced option, off until you set it up with your own Google
+  registration. It has not been tried with a real Google account yet.
 - **Updates.** ROSA asks GitHub once a day whether a newer release is out (you can turn this off in Maintenance ›
   This PC). An update is installed only when you click, beside the version you use, which you can go back to.
 
@@ -57,6 +60,9 @@ are kept. To remove them too, run the app folder's `uninstall.ps1 -RemoveLibrary
 This repository is also a plugin marketplace. Its plugin, `rosa`, carries the ROSA study skill and lets the AI app
 search and read your books through ROSA Library on the same PC. The skill works without ROSA Library; the library tools
 then say how to install it.
+
+With ROSA Library installed, press **Install** beside your AI app in Maintenance › This PC › AI apps. ROSA carries the
+plugin, so nothing is downloaded, and it offers later versions there too. To install it by hand instead:
 
 - **Claude Code** (the Claude desktop app's Code tab, or the terminal): `/plugin install rosa --marketplace subverse-rosa/rosa-library`
 - **Codex and the ChatGPT desktop app:** add the marketplace `subverse-rosa/rosa-library` on the Plugins page and install
